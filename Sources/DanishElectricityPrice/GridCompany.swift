@@ -71,22 +71,22 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
     GridCompany(
       gln: "5790001089030", name: "N1", shortName: "N1", area: .dk1, chargeTypeCodes: ["CD"],
       regionSummary: "Det meste af Jylland",
-      searchKeywords: ["Aalborg", "Esbjerg", "Randers", "Viborg", "Herning", "Silkeborg", "Sønderborg", "Aabenraa", "Vildbjerg", "Norlys", "Eniig", "Syd Energi"],
+      searchKeywords: ["Aalborg", "Esbjerg", "Randers", "Viborg", "Herning", "Silkeborg", "Sønderborg", "Aabenraa", "Horsens", "Vejle", "Varde", "Billund", "Ærø", "Vildbjerg", "Norlys", "Eniig", "Syd Energi"],
       isTopTier: true),
     GridCompany(
       gln: "5790000705184", name: "Cerius", shortName: "Cerius", area: .dk2, chargeTypeCodes: ["30TR_C_ET"],
       regionSummary: "Midt-, Nordvest- og Sydsjælland, Lolland-Falster og Møn",
-      searchKeywords: ["Næstved", "Køge", "Holbæk", "Kalundborg", "Slagelse", "Ringsted", "Nakskov", "Nykøbing F", "SEAS-NVE", "NKE", "Andel"],
+      searchKeywords: ["Næstved", "Køge", "Roskilde", "Holbæk", "Kalundborg", "Slagelse", "Ringsted", "Nakskov", "Nykøbing F", "SEAS-NVE", "NKE", "Andel"],
       isTopTier: true),
     GridCompany(
       gln: "5790000704842", name: "Konstant", shortName: "Konstant", area: .dk1, chargeTypeCodes: ["C_FBTNTR_B"],
       regionSummary: "Østjylland: Aarhus, Djursland og Horsens-egnen",
-      searchKeywords: ["Aarhus", "Horsens", "Grenaa", "Ebeltoft", "NRGi"],
+      searchKeywords: ["Aarhus", "Horsens", "Vejle", "Samsø", "Grenaa", "Ebeltoft", "NRGi"],
       isTopTier: true),
     GridCompany(
       gln: "5790000610976", name: "Vores Elnet", shortName: "Vores Elnet", area: .dk1, chargeTypeCodes: ["TNT1009"],
       regionSummary: "Fyn og omliggende øer",
-      searchKeywords: ["Odense", "Nyborg", "Assens", "Faaborg", "Bogense", "Energi Fyn"],
+      searchKeywords: ["Odense", "Nyborg", "Assens", "Faaborg", "Bogense", "Svendborg", "Gislev", "Energi Fyn"],
       isTopTier: true),
     GridCompany(
       gln: "5790000392261", name: "TREFOR El-net", shortName: "TREFOR El-net", area: .dk1, chargeTypeCodes: ["C"],
@@ -96,12 +96,12 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
     GridCompany(
       gln: "5790000610099", name: "Dinel", shortName: "Dinel", area: .dk1, chargeTypeCodes: ["TCL<100_02"],
       regionSummary: "Østjylland: vest og syd for Aarhus, Odder, Skanderborg og Favrskov",
-      searchKeywords: ["Aarhus", "Odder", "Skanderborg", "Favrskov", "Samsø", "AURA"],
+      searchKeywords: ["Aarhus", "Odder", "Skanderborg", "Favrskov", "AURA"],
       isTopTier: true),
     GridCompany(
       gln: "5790000610877", name: "Nord Energi Net", shortName: "Nord Energi", area: .dk1, chargeTypeCodes: ["TAC"],
       regionSummary: "Vendsyssel i Nordjylland",
-      searchKeywords: ["Hjørring", "Brønderslev", "Frederikshavn", "Skagen", "Løkken"],
+      searchKeywords: ["Aalborg", "Hjørring", "Brønderslev", "Frederikshavn", "Skagen", "Løkken"],
       isTopTier: true),
 
     // The rest.
@@ -110,13 +110,13 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
       regionSummary: "Thy og Mors", searchKeywords: ["Thisted", "Nykøbing Mors", "Thy-Mors Energi Elnet"]),
     GridCompany(
       gln: "5790000392551", name: "FLOW Elnet", shortName: "FLOW Elnet", area: .dk1, chargeTypeCodes: ["FE1 NT-01"],
-      regionSummary: "Sydfyn og Svendborg", searchKeywords: ["Svendborg", "Tåsinge", "Ærø", "SEF Net"]),
+      regionSummary: "Sydfyn og Svendborg", searchKeywords: ["Svendborg", "Tåsinge", "SEF Net"]),
     GridCompany(
       gln: "5790000395620", name: "NOE Net", shortName: "NOE Net", area: .dk1, chargeTypeCodes: ["30030"],
       regionSummary: "Nordvestjylland", searchKeywords: ["Holstebro", "Lemvig", "Struer", "Ulfborg"]),
     GridCompany(
       gln: "5790000681327", name: "RAH Net", shortName: "RAH Net", area: .dk1, chargeTypeCodes: ["RAH-C"],
-      regionSummary: "Ringkøbing-Skjern", searchKeywords: ["Ringkøbing", "Skjern", "Videbæk", "Videbæk Elnet"]),
+      regionSummary: "Ringkøbing-Skjern", searchKeywords: ["Ringkøbing", "Skjern", "Videbæk", "Billund", "Videbæk Elnet"]),
     GridCompany(
       gln: "5790000706686", name: "TREFOR El-net Øst", shortName: "TREFOR El-net Øst", area: .dk2,
       chargeTypeCodes: ["46"], regionSummary: "Bornholm", searchKeywords: ["Rønne", "Nexø", "Bornholm", "Østkraft"]),
@@ -143,7 +143,7 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
       regionSummary: "Nordøstfyn og Kerteminde", searchKeywords: ["Kerteminde", "Munkebo"]),
     GridCompany(
       gln: "5790001089023", name: "Midtfyns Elforsyning", shortName: "Midtfyns Elforsyning", area: .dk1,
-      chargeTypeCodes: ["TNT15000"], regionSummary: "Midtfyn", searchKeywords: ["Ringe", "Årslev", "Gislev"]),
+      chargeTypeCodes: ["TNT15000"], regionSummary: "Midtfyn", searchKeywords: ["Ringe", "Årslev"]),
     GridCompany(
       gln: "5790001088309", name: "Forsyning Elnet", shortName: "Forsyning Elnet", area: .dk1,
       chargeTypeCodes: ["STR-NT-03", "STR-NT-02"], regionSummary: "Struer by", searchKeywords: ["Struer"]),
@@ -152,7 +152,7 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
       regionSummary: "Ikast by", searchKeywords: ["Ikast"]),
     GridCompany(
       gln: "5790000681105", name: "Grindsted Elnet", shortName: "Grindsted Elnet", area: .dk1,
-      chargeTypeCodes: ["GEV-NT-01"], regionSummary: "Grindsted by", searchKeywords: ["Grindsted", "Billund"]),
+      chargeTypeCodes: ["GEV-NT-01"], regionSummary: "Grindsted by", searchKeywords: ["Grindsted"]),
     GridCompany(
       gln: "5790001095239", name: "Kimbrer Elnet", shortName: "Kimbrer Elnet", area: .dk1, chargeTypeCodes: ["C-Tarif"],
       regionSummary: "Aars og Hornum", searchKeywords: ["Aars", "Vesthimmerland"]),
@@ -170,7 +170,7 @@ public struct GridCompany: Codable, Sendable, Equatable, Hashable, Identifiable 
       regionSummary: "Sunds", searchKeywords: ["Sunds", "Herning"]),
     GridCompany(
       gln: "5790001095451", name: "Aal El-Net", shortName: "Aal El-Net", area: .dk1, chargeTypeCodes: ["AAL-NT-05"],
-      regionSummary: "Oksbøl, Vrøgum og Bordrup", searchKeywords: ["Oksbøl", "Varde"]),
+      regionSummary: "Oksbøl, Vrøgum og Bordrup", searchKeywords: ["Oksbøl", "Varde Kommune"]),
     GridCompany(
       gln: "5790001103460", name: "Læsø Elnet", shortName: "Læsø Elnet", area: .dk1, chargeTypeCodes: ["43100"],
       regionSummary: "Læsø", searchKeywords: ["Læsø", "Byrum", "Vesterø", "Østerby"]),

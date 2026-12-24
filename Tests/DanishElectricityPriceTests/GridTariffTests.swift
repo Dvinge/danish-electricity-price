@@ -58,6 +58,23 @@ private func near(_ value: Double?, _ expected: Double, tolerance: Double = 0.00
     #expect(GridCompany.search(query).map(\.name) == names)
   }
 
+  /// Towns and islands whose grid company is easy to get wrong, and cities split between several.
+  @Test(arguments: [
+    ("Samsø", ["Konstant"]),
+    ("Ærø", ["N1"]),
+    ("Gislev", ["Vores Elnet"]),
+    ("Varde", ["N1", "Aal El-Net"]),
+    ("Billund", ["N1", "RAH Net"]),
+    ("Roskilde", ["Radius Elnet", "Cerius"]),
+    ("Svendborg", ["Vores Elnet", "FLOW Elnet"]),
+    ("Horsens", ["N1", "Konstant"]),
+    ("Vejle", ["N1", "Konstant", "TREFOR El-net"]),
+    ("Aalborg", ["N1", "Nord Energi Net"]),
+  ])
+  func searchFindsEveryCompanyInATown(query: String, names: [String]) {
+    #expect(GridCompany.search(query).map(\.name) == names)
+  }
+
   @Test func emptySearchListsEveryone() {
     #expect(GridCompany.search("").count == 32)
     #expect(GridCompany.search("   ").count == 32)
