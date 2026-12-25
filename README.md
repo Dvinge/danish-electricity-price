@@ -119,11 +119,14 @@ All times are `Date`s; days and clock hours are Danish local time.
 
 | Data | Source | Licence |
 |---|---|---|
-| Spot prices | Energinet, Energi Data Service, dataset [DayAheadPrices](https://www.energidataservice.dk/tso-electricity/DayAheadPrices) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Spot prices | Energinet, Energi Data Service, dataset [DayAheadPrices](https://www.energidataservice.dk/tso-electricity/DayAheadPrices) | [Energinet's terms](https://www.energidataservice.dk/terms-and-conditions); not CC BY 4.0 |
 | Grid tariffs, Energinet's tariffs, electricity tax | Energinet, Energi Data Service, dataset [DatahubPricelist](https://www.energidataservice.dk/tso-electricity/DatahubPricelist) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-Contains data from Energinet (Energi Data Service), CC BY 4.0. The API is free and needs no key, but it rate-limits:
-cache what you fetch, and don't poll it.
+Contains tariff data from Energinet (Energi Data Service), CC BY 4.0. The package bundles no spot prices, only the
+tariffs; the few spot prices in this repository are test fixtures. Energinet's terms exclude the spot prices from
+CC BY 4.0, so read them before you use spot prices commercially.
+
+The API is free and needs no key, but it rate-limits: cache what you fetch, and don't poll it.
 
 ## Refreshing the tariff snapshot
 
